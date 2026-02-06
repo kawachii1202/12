@@ -4,6 +4,7 @@
   --primary-700: #005f6b;
   --primary-400: #007f8e;
   --primary-200: #d9ecee;
+  --primary-300: #b0d7dc;
 
   --secondary-400: #f5ba4b;
   --secondary-300: #fceac7;
@@ -161,6 +162,7 @@ li {
   align-items: center;
   gap: 1.25rem; /* 20px */
   width: 8rem; /* 128px */
+  cursor: pointer;
 }
 
 .category-item.item-large {
@@ -220,8 +222,8 @@ li {
   width: 0.66rem;
   height: 0.66rem;
   background-color: var(--primary-200);
-  left: 0.5rem;
-  top: 0.2rem;
+  left: 0.7rem;
+  top: 0.4rem;
 }
 
 .icon-deco.secondary .shape-1 {
@@ -235,8 +237,8 @@ li {
   width: 0.66rem;
   height: 0.66rem;
   background-color: var(--secondary-300);
-  left: 0.5rem;
-  top: 0.2rem;
+  left: 0.7rem;
+  top: 0.4rem;
 }
 
 .title-group h2 {
@@ -270,6 +272,7 @@ li {
   display: flex;
   align-items: center;
   font-family: "Arimo", sans-serif;
+  cursor: pointer;
 }
 
 /* Course Grid */
@@ -289,9 +292,22 @@ li {
   min-height: 14.75rem;
   cursor: pointer;
 }
+.course-card:hover {
+  box-shadow: 0px 4px 4px 0px var(--primary-300);
+}
+.course-card2 {
+  background: #fff;
+  border-radius: 12px;
+  padding: 0.875rem 1.0625rem;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  min-height: 14.75rem;
+  cursor: pointer;
+}
 
-.course-card.highlight-shadow {
-  box-shadow: 4px 4px 4px 0px var(--secondary-300);
+.course-card2:hover {
+  box-shadow: 0px 4px 4px 0px var(--secondary-300);
 }
 
 .card-content {
@@ -332,11 +348,13 @@ li {
 
 .promo-grid {
   display: flex;
+  gap: 1rem;
   justify-content: center;
   align-items: center;
 }
 
 .promo-item {
+  display: flex;
   width: 30rem;
   height: 20.375rem;
   overflow: hidden;
@@ -387,17 +405,20 @@ li {
   font-family: "DM Sans", sans-serif;
 }
 
+.contact-details {
+  border-left: 0.3px solid #d9ecee;
+}
+
 .contact-details p {
   font-size: 1rem; /* 16px */
   line-height: 2; /* 33px */
   margin-bottom: 0;
-  border-left: 0.3px solid #d9ecee;
   padding-left: 20px;
 }
 
-.resolution-hint {
+/* .resolution-hint {
   margin-top: 0.5rem;
-}
+} */
 
 .copyright {
   font-size: 0.8125rem; /* 13px */
