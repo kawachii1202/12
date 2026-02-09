@@ -425,3 +425,219 @@ li {
   margin-top: auto;
   align-self: flex-end;
 }
+
+/* Utilities for Mobile Responsiveness */
+.mobile-only {
+  display: none !important;
+}
+
+@media screen and (max-width: 768px) {
+  /* Hide desktop-only elements */
+  .desktop-only {
+    display: none !important;
+  }
+
+  /* Show mobile-only elements */
+  .mobile-only {
+    display: block !important;
+  }
+
+  /* Override Global Layout */
+  .container {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 24px;
+    margin: 0;
+  }
+
+  /* Header */
+  .site-header {
+    position: relative;
+    z-index: 20;
+  }
+
+  .nav-container {
+    width: 100%;
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .mobile-logo-container {
+    width: 223px;
+    height: auto;
+  }
+
+  .mobile-menu-icon {
+    width: 39px;
+    height: 39px;
+    cursor: pointer;
+  }
+
+  .top-bar {
+    padding: 10px;
+  }
+
+  .top-bar p {
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+  }
+
+  /* Hero Section */
+  .hero-section {
+    margin-top: 0;
+    padding: 10px 24px;
+  }
+
+  .mobile-hero-wrapper {
+    width: 100%;
+    border-radius: 13px;
+    overflow: hidden;
+    aspect-ratio: 1380 / 450;
+  }
+
+  .hero-img-mobile {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* Category Section */
+  .category-section {
+    margin-top: 10px;
+    padding: 10px 24px;
+  }
+
+  .category-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  .category-item {
+    width: auto;
+    gap: 6px;
+  }
+
+  .category-item img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .category-item h3 {
+    font-size: 12px;
+    white-space: pre-wrap;
+    line-height: 12px;
+  }
+
+  /* Hot Courses & Ending Soon Sections */
+  .course-section {
+    margin-top: 10px;
+    padding: 10px 24px;
+  }
+
+  .section-header {
+    align-items: flex-end;
+  }
+
+  .title-group h2 {
+    font-size: 20px;
+    line-height: 20px;
+  }
+
+  .view-all {
+    font-size: 12px;
+  }
+
+  .course-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+
+  .course-card,
+  .course-card2 {
+    width: 100%;
+    padding: 14px 17px;
+    gap: 27px;
+    min-height: auto;
+  }
+
+  .course-title {
+    font-size: 20px;
+  }
+
+  .course-org {
+    font-size: 14px;
+  }
+
+  .read-more {
+    font-size: 14px;
+  }
+
+  /* Tag List */
+  .tag-list {
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  /* Mobile Promo Banner */
+  .mobile-promo-section,
+  .mobile-bottom-promo {
+    padding: 10px 0; /* Adjust padding as needed */
+    display: flex !important;
+    justify-content: center;
+  }
+
+  .mobile-promo-wrapper,
+  .mobile-promo-wrapper-bottom {
+    width: 100%;
+    overflow: hidden;
+    /* Matches Figma aspect ratio for the promo image wrapper */
+    position: relative;
+  }
+
+  /* Footer */
+  .site-footer {
+    height: auto;
+    padding: 16px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+    padding: 16px 0;
+  }
+
+  .mobile-footer-logo-wrapper {
+    width: 222px;
+    height: 106px;
+  }
+
+  .footer-info {
+    width: 100%;
+    height: auto;
+    gap: 0;
+  }
+
+  .contact-details {
+    border-left: none;
+  }
+
+  .contact-details p {
+    padding-left: 0;
+    font-size: 16px;
+    line-height: 33px;
+  }
+
+  .copyright {
+    font-size: 10px;
+    margin-top: 10px;
+  }
+}

@@ -5,10 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>產業新尖兵</title>
     <link rel="stylesheet" href="style.css" />
+    <!-- <link rel="stylesheet" href="mobile.css" /> -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;700&family=Inter:wght@400&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500&family=Source+Code+Pro:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;700&family=Inter:wght@400&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500&family=Source+Code+Pro:wght@400;500&family=Arimo:wght@400&display=swap"
       rel="stylesheet"
     />
   </head>
@@ -23,16 +24,37 @@
       </div>
       <div class="main-nav">
         <div class="nav-container">
-          <a href="#" class="logo">
+          <!-- Desktop Logo -->
+          <a href="#" class="logo desktop-only">
             <img src="img/logo-header.png" alt="Logo" />
           </a>
-          <nav class="nav-links">
+          <!-- Mobile Logo -->
+          <div class="mobile-logo-container mobile-only">
+            <img
+              src="https://www.figma.com/api/mcp/asset/04eaa321-4c7e-4715-8c1a-fb816141d618"
+              alt="Logo"
+              class="mobile-logo"
+            />
+          </div>
+
+          <!-- Desktop Nav -->
+          <nav class="nav-links desktop-only">
             <a href="#" class="nav-item">計畫說明</a>
             <a href="#" class="nav-item">課程搜尋</a>
             <a href="#" class="nav-item">最新消息</a>
             <a href="#" class="nav-item">個人專區</a>
           </nav>
-          <a href="#" class="btn-login">登入/註冊</a>
+
+          <!-- Desktop Login Btn -->
+          <a href="#" class="btn-login desktop-only">登入/註冊</a>
+
+          <!-- Mobile Hamburger -->
+          <div class="mobile-menu-icon mobile-only">
+            <img
+              src="https://www.figma.com/api/mcp/asset/b897af90-f23f-47f9-910c-3b1f20ea0baf"
+              alt="Menu"
+            />
+          </div>
         </div>
       </div>
     </header>
@@ -41,7 +63,20 @@
       <!-- Hero Section -->
       <section class="hero-section">
         <div class="container">
-          <img src="img/hero-banner.png" alt="Hero Banner" class="hero-img" />
+          <!-- Desktop Hero -->
+          <img
+            src="img/hero-banner.png"
+            alt="Hero Banner"
+            class="hero-img desktop-only"
+          />
+          <!-- Mobile Hero -->
+          <div class="mobile-hero-wrapper mobile-only">
+            <img
+              src="https://www.figma.com/api/mcp/asset/bed7c9cf-9bd3-419f-9832-cd25fee0f12c"
+              alt="Hero Banner"
+              class="hero-img-mobile"
+            />
+          </div>
         </div>
       </section>
 
@@ -138,6 +173,20 @@
         </div>
       </section>
 
+      <!-- Promotion Banner (Mobile Only - based on Figma design flow) -->
+      <!-- The Figma design has an image banner "image 49" between sections. The desktop has a bottom promo section. -->
+      <!-- I'll add the mobile promo banner here and hide on desktop -->
+      <section class="mobile-promo-section mobile-only">
+        <div class="container">
+          <div class="mobile-promo-wrapper">
+            <img
+              src="https://www.figma.com/api/mcp/asset/7f105c54-f75e-45e4-9b6e-ccfe35f6a801"
+              alt="Promotion"
+            />
+          </div>
+        </div>
+      </section>
+
       <section class="course-section ending-soon">
         <div class="container">
           <div class="section-header">
@@ -188,7 +237,9 @@
           </div>
         </div>
       </section>
-      <section class="promotion-section">
+
+      <!-- Desktop Promotion Section -->
+      <section class="promotion-section desktop-only">
         <div class="container">
           <div class="promo-grid">
             <div class="promo-item">
@@ -217,17 +268,50 @@
           </div>
         </div>
       </section>
+
+      <!-- Mobile Bottom Image (Figma has another image 49 at the bottom) -->
+      <section class="mobile-bottom-promo mobile-only">
+        <div class="container">
+          <div class="mobile-promo-wrapper-bottom">
+            <img
+              src="https://www.figma.com/api/mcp/asset/7f105c54-f75e-45e4-9b6e-ccfe35f6a801"
+              alt="Promotion"
+            />
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
       <div class="footer-container">
-        <img src="img/logo-footer.png" alt="Footer Logo" class="footer-logo" />
+        <!-- Desktop Footer Logo -->
+        <img
+          src="img/logo-footer.png"
+          alt="Footer Logo"
+          class="footer-logo desktop-only"
+        />
+
+        <!-- Mobile Footer Logo -->
+        <div class="mobile-footer-logo-wrapper mobile-only">
+          <img
+            src="https://www.figma.com/api/mcp/asset/43e96d72-47e4-4f57-a9b0-2a3fef2693c9"
+            alt="Footer Logo"
+          />
+        </div>
+
         <div class="footer-info">
           <div class="contact-details">
             <p>勞動力發展署</p>
-            <p>地址：24219新北市新莊區中平路439號南棟4樓</p>
-            <p>電話代表號：886-2-8995-6000</p>
-            <p>客服專線：0800-777-888</p>
+            <p class="desktop-only">
+              地址：24219新北市新莊區中平路439號南棟4樓
+            </p>
+            <p class="mobile-only">地址：</p>
+            <p class="mobile-only">
+              24219新北市新莊區中平路439號南棟4樓<br />客服專線：
+            </p>
+            <p class="desktop-only">電話代表號：886-2-8995-6000</p>
+            <p class="desktop-only">客服專線：0800-777-888</p>
+            <p class="mobile-only">0800-777-888</p>
             <p class="resolution-hint">最佳瀏覽解析度為1024x768以上</p>
           </div>
           <p class="copyright">
