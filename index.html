@@ -15,13 +15,29 @@
   </head>
   <body>
     <header class="site-header">
-      <div class="top-bar">
+      <!-- <div class="top-bar">
         <div>
           <p>
             有意參加本計畫之青年，請於本網站提出申請，並向訓練單位完成報名!對於來源不明之網路訊息切勿輕信並予查證，以保護個人資訊，避免權益遭受損害。
           </p>
         </div>
+      </div> -->
+      <div class="top-bar">
+        <div class="marquee">
+          <div class="marquee__track">
+            <div class="marquee__content">
+              <ul class="marquee__list">
+                <li class="marquee__item marquee__item--text">
+                  <p>
+                    有意參加本計畫之青年，請於本網站提出申請，並向訓練單位完成報名！對於來源不明之網路訊息切勿輕信並予查證，以保護個人資訊，避免權益遭受損害。
+                  </p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </div>
+
       <div class="main-nav">
         <div class="nav-container">
           <!-- Desktop Logo -->
@@ -50,10 +66,7 @@
 
           <!-- Mobile Hamburger -->
           <div class="mobile-menu-icon mobile-only">
-            <img
-              src="https://www.figma.com/api/mcp/asset/b897af90-f23f-47f9-910c-3b1f20ea0baf"
-              alt="Menu"
-            />
+            <img src="./img/bars-solid-full (1) 1.svg" alt="Menu" />
           </div>
         </div>
       </div>
@@ -119,15 +132,13 @@
             </div>
             <a href="#" class="view-all">查看全部&gt;</a>
           </div>
-
-          <div class="tag-list">
+          <div class="tag-list desktop-only">
             <span class="tag">大數據</span>
             <span class="tag">UX</span>
             <span class="tag">AI</span>
             <span class="tag">行銷</span>
             <span class="tag">前端</span>
           </div>
-
           <div class="course-grid">
             <!-- Course Card 1 -->
             <article class="course-card">
@@ -171,22 +182,21 @@
             </article>
           </div>
         </div>
+        <div class="tag-list mobile-only">
+          <span class="tag">大數據</span>
+          <span class="tag">UX</span>
+          <span class="tag">AI</span>
+          <span class="tag">行銷</span>
+          <span class="tag">前端</span>
+        </div>
       </section>
-
-      <!-- Promotion Banner (Mobile Only - based on Figma design flow) -->
-      <!-- The Figma design has an image banner "image 49" between sections. The desktop has a bottom promo section. -->
-      <!-- I'll add the mobile promo banner here and hide on desktop -->
       <section class="mobile-promo-section mobile-only">
         <div class="container">
           <div class="mobile-promo-wrapper">
-            <img
-              src="https://www.figma.com/api/mcp/asset/7f105c54-f75e-45e4-9b6e-ccfe35f6a801"
-              alt="Promotion"
-            />
+            <img src="./img/image 49.png" alt="Promotion" />
           </div>
         </div>
       </section>
-
       <section class="course-section ending-soon">
         <div class="container">
           <div class="section-header">
@@ -237,7 +247,6 @@
           </div>
         </div>
       </section>
-
       <!-- Desktop Promotion Section -->
       <section class="promotion-section desktop-only">
         <div class="container">
@@ -268,20 +277,32 @@
           </div>
         </div>
       </section>
-
-      <!-- Mobile Bottom Image (Figma has another image 49 at the bottom) -->
+      <!-- Mobile Bottom Image-->
       <section class="mobile-bottom-promo mobile-only">
         <div class="container">
           <div class="mobile-promo-wrapper-bottom">
-            <img
-              src="https://www.figma.com/api/mcp/asset/7f105c54-f75e-45e4-9b6e-ccfe35f6a801"
-              alt="Promotion"
-            />
+            <iframe
+              width="375"
+              height="326"
+              src="https://www.youtube.com/embed/KfqgjvKaBYA?si=mdOlUw8vbXScAdrJ"
+              title="YouTube video player"
+              frameborder="0"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
           </div>
         </div>
       </section>
     </main>
-
     <footer class="site-footer">
       <div class="footer-container">
         <!-- Desktop Footer Logo -->
